@@ -1,0 +1,946 @@
+{
+ "raw_rows": 7671354,
+ "raw_cols": 9,
+ "dep_min": "2019-04-12 05:50:00",
+ "dep_max": "2019-10-20 22:14:00",
+ "obs_min": "2019-04-11 21:49:46",
+ "obs_max": "2019-08-22 19:06:26",
+ "missing": {
+  "insert_date": 0,
+  "origin": 0,
+  "destination": 0,
+  "start_date": 0,
+  "end_date": 0,
+  "train_type": 0,
+  "price": 573121,
+  "train_class": 26690,
+  "fare": 26690
+ },
+ "class_null_also_price_null": 26690,
+ "miss_by_lead": {
+  "0\u20133": 16.3,
+  "4\u20137": 10.9,
+  "8\u201314": 8.4,
+  "15\u201330": 6.5,
+  "31\u201345": 6.0,
+  "46+": 5.5
+ },
+ "impact": [
+  {
+   "rule": "Exact duplicate rows (scraper repeats)",
+   "rows_removed": 11830,
+   "% of raw": 0.15
+  },
+  {
+   "rule": "No price (target missing, likely sold out)",
+   "rows_removed": 568887,
+   "% of raw": 7.42
+  },
+  {
+   "rule": "Price = \u20ac0 (data error)",
+   "rows_removed": 51,
+   "% of raw": 0.0
+  },
+  {
+   "rule": "Scraped after departure (negative lead time)",
+   "rows_removed": 10296,
+   "% of raw": 0.13
+  }
+ ],
+ "clean_rows": 7080290,
+ "missing_after_clean": 0,
+ "outliers": {
+  "iqr_fence": 128.95,
+  "iqr_rows": 38179,
+  "sigma_limit": 138.38,
+  "sigma_rows": 29174,
+  "iqr_pct": 0.54,
+  "sigma_pct": 0.41,
+  "share_premium_class": 99.5,
+  "share_mad_bcn": 99.5,
+  "q1": 41.2,
+  "q3": 76.3,
+  "mean": 61.39,
+  "median": 58.15,
+  "std": 25.66,
+  "min": 12.85,
+  "max": 342.8
+ },
+ "skew": 0.75,
+ "eda_month": {
+  "Apr": {
+   "avg": 71.42,
+   "rows": 394495
+  },
+  "May": {
+   "avg": 63.83,
+   "rows": 1998725
+  },
+  "Jun": {
+   "avg": 65.11,
+   "rows": 1819812
+  },
+  "Jul": {
+   "avg": 58.06,
+   "rows": 1580236
+  },
+  "Aug": {
+   "avg": 54.25,
+   "rows": 650339
+  },
+  "Sep": {
+   "avg": 54.43,
+   "rows": 499415
+  },
+  "Oct": {
+   "avg": 45.13,
+   "rows": 137268
+  }
+ },
+ "eda_quarter": {
+  "Q2": {
+   "avg": 65.1,
+   "rows": 4213032
+  },
+  "Q3": {
+   "avg": 56.49,
+   "rows": 2729990
+  },
+  "Q4": {
+   "avg": 45.13,
+   "rows": 137268
+  }
+ },
+ "eda_season": {
+  "Spring": {
+   "avg": 65.08,
+   "rows": 2393220
+  },
+  "Summer": {
+   "avg": 60.62,
+   "rows": 4050387
+  },
+  "Autumn": {
+   "avg": 52.42,
+   "rows": 636683
+  }
+ },
+ "eda_dow": {
+  "Mon": 60.94,
+  "Tue": 57.85,
+  "Wed": 58.9,
+  "Thu": 60.75,
+  "Fri": 65.57,
+  "Sat": 57.53,
+  "Sun": 67.84
+ },
+ "month_vs_lead": {
+  "Apr": {
+   "all searches": 71.42,
+   "mean lead (days)": 6.47,
+   "searched 15\u201330 days ahead": 63.61
+  },
+  "May": {
+   "all searches": 63.83,
+   "mean lead (days)": 20.63,
+   "searched 15\u201330 days ahead": 61.65
+  },
+  "Jun": {
+   "all searches": 65.11,
+   "mean lead (days)": 22.01,
+   "searched 15\u201330 days ahead": 63.84
+  },
+  "Jul": {
+   "all searches": 58.06,
+   "mean lead (days)": 38.7,
+   "searched 15\u201330 days ahead": 60.17
+  },
+  "Aug": {
+   "all searches": 54.25,
+   "mean lead (days)": 28.25,
+   "searched 15\u201330 days ahead": 53.65
+  },
+  "Sep": {
+   "all searches": 54.43,
+   "mean lead (days)": 31.54,
+   "searched 15\u201330 days ahead": 58.28
+  },
+  "Oct": {
+   "all searches": 45.13,
+   "mean lead (days)": 51.23,
+   "searched 15\u201330 days ahead": NaN
+  }
+ },
+ "lead_effect": {
+  "avg_60d": 50.22,
+  "avg_30d": 59.38,
+  "avg_0_2d": 77.93
+ },
+ "corr_with_price": {
+  "days_to_departure": -0.238,
+  "month": -0.184,
+  "quarter": -0.184,
+  "day_of_week": 0.081,
+  "is_weekend": 0.043,
+  "day_of_year": -0.184,
+  "dep_hour": 0.038,
+  "duration_h": -0.237,
+  "month_sin": 0.176,
+  "month_cos": -0.123,
+  "dow_sin": -0.079,
+  "dow_cos": -0.009
+ },
+ "representativeness": {
+  "Apr": {
+   "full data %": 5.57,
+   "sample %": 5.56,
+   "difference (pp)": -0.01
+  },
+  "May": {
+   "full data %": 28.23,
+   "sample %": 28.27,
+   "difference (pp)": 0.04
+  },
+  "Jun": {
+   "full data %": 25.7,
+   "sample %": 25.7,
+   "difference (pp)": 0.0
+  },
+  "Jul": {
+   "full data %": 22.32,
+   "sample %": 22.35,
+   "difference (pp)": 0.03
+  },
+  "Aug": {
+   "full data %": 9.19,
+   "sample %": 9.19,
+   "difference (pp)": 0.0
+  },
+  "Sep": {
+   "full data %": 7.05,
+   "sample %": 7.01,
+   "difference (pp)": -0.04
+  },
+  "Oct": {
+   "full data %": 1.94,
+   "sample %": 1.93,
+   "difference (pp)": -0.01
+  }
+ },
+ "split": {
+  "test_cutoff": "2019-07-26",
+  "val_cutoff": "2019-07-09",
+  "train": 796171,
+  "test": 203829,
+  "sub": 674765,
+  "val": 121406,
+  "train_pct": 79.6,
+  "test_pct": 20.4,
+  "test_months": {
+   "Jul": 22565,
+   "Aug": 91932,
+   "Sep": 70053,
+   "Oct": 19279
+  },
+  "train_first": "2019-04-12",
+  "test_last": "2019-10-20"
+ },
+ "cum95_would_keep": [
+  "duration_h",
+  "route",
+  "fare",
+  "dep_hour",
+  "train_type",
+  "train_class",
+  "day_of_week"
+ ],
+ "month_ablation": [
+  {
+   "fold": "predict June (train Apr\u2013May)",
+   "with_month": 7.9,
+   "without_month": 7.63
+  },
+  {
+   "fold": "predict July (train Apr\u2013Jun)",
+   "with_month": 10.65,
+   "without_month": 10.53
+  }
+ ],
+ "importance": {
+  "duration_h": 0.25475,
+  "route": 0.14743,
+  "fare": 0.09516,
+  "dep_hour": 0.05131,
+  "train_type": 0.03988,
+  "train_class": 0.02971,
+  "day_of_week": 0.01899,
+  "dow_sin": 0.01303,
+  "days_to_departure": 0.01041,
+  "dow_cos": 0.00322,
+  "quarter": 0.0,
+  "season": 0.0,
+  "month": 0.0,
+  "is_weekend": 0.0,
+  "day_of_year": 0.0,
+  "month_cos": 0.0,
+  "month_sin": 0.0
+ },
+ "selected": [
+  "route",
+  "train_type",
+  "train_class",
+  "fare",
+  "days_to_departure",
+  "day_of_week",
+  "dep_hour",
+  "duration_h",
+  "dow_sin",
+  "dow_cos"
+ ],
+ "dropped": [
+  "season",
+  "month",
+  "quarter",
+  "is_weekend",
+  "day_of_year",
+  "month_sin",
+  "month_cos"
+ ],
+ "fs_check": {
+  "window_all": 7.985595893710835,
+  "window_selected": 8.725004737865811,
+  "folds_all": [
+   7.89579461919647,
+   10.651902693260272
+  ],
+  "folds_selected": [
+   7.627461197584577,
+   10.529053950806906
+  ],
+  "folds": [
+   "predict June (train Apr\u2013May)",
+   "predict July (train Apr\u2013Jun)"
+  ]
+ },
+ "fs_used": "selected",
+ "tuning": {
+  "KNN k=5": 9.41,
+  "KNN k=15": 9.91,
+  "KNN k=30": 10.34,
+  "RF leaf=3": 8.38,
+  "RF leaf=10": 8.63,
+  "RF leaf=30": 9.14,
+  "GB leaves=31": 9.03,
+  "GB leaves=127": 9.08,
+  "GB leaves=255": 8.84,
+  "Linear": 15.45
+ },
+ "chosen_params": {
+  "knn_k": 5,
+  "rf_leaf": 3,
+  "gb_leaves": 255,
+  "gb_trees": 120
+ },
+ "val_best": {
+  "Linear regression": 15.45,
+  "KNN": 9.41,
+  "Random forest": 8.38,
+  "Gradient boosting": 8.84
+ },
+ "chosen_model": "Random forest",
+ "test_results": {
+  "Linear regression": {
+   "test_MAE": 7.626,
+   "test_RMSE": 10.329,
+   "test_R2": 0.779,
+   "test_MAPE": 17.3,
+   "test_within10": 49.388,
+   "test_within20": 74.009,
+   "train_MAPE": 13.079,
+   "train_R2": 0.85,
+   "fit_s": 5.261,
+   "predict_s": 0.209
+  },
+  "KNN": {
+   "test_MAE": 6.134,
+   "test_RMSE": 9.898,
+   "test_R2": 0.797,
+   "test_MAPE": 13.787,
+   "test_within10": 56.338,
+   "test_within20": 75.883,
+   "train_MAPE": 4.482,
+   "train_R2": 0.967,
+   "fit_s": 0.651,
+   "predict_s": 82.99
+  },
+  "Random forest": {
+   "test_MAE": 5.73,
+   "test_RMSE": 9.117,
+   "test_R2": 0.828,
+   "test_MAPE": 12.845,
+   "test_within10": 59.392,
+   "test_within20": 77.916,
+   "train_MAPE": 4.704,
+   "train_R2": 0.968,
+   "fit_s": 25.052,
+   "predict_s": 1.121
+  },
+  "Gradient boosting": {
+   "test_MAE": 5.673,
+   "test_RMSE": 8.734,
+   "test_R2": 0.842,
+   "test_MAPE": 12.778,
+   "test_within10": 60.954,
+   "test_within20": 79.38,
+   "train_MAPE": 6.148,
+   "train_R2": 0.953,
+   "fit_s": 8.228,
+   "predict_s": 0.626
+  }
+ },
+ "naive_benchmark": {
+  "MAE": 8.751781787674961,
+  "RMSE": 12.759355994140154,
+  "R2": 0.6622459364260922,
+  "MAPE": 20.6156591697537,
+  "within10": 42.23785624224227,
+  "within20": 65.38225669556343
+ },
+ "test_ci": {
+  "Naive baseline": {
+   "MAPE": [
+    18.95863998706195,
+    22.36295726753264
+   ],
+   "MAE": [
+    8.218408268801763,
+    9.300491388956928
+   ],
+   "RMSE": [
+    12.110410964569466,
+    13.389120002605447
+   ],
+   "R2": [
+    0.6143752451707146,
+    0.704372238614362
+   ]
+  },
+  "Linear regression": {
+   "MAPE": [
+    16.164409338940665,
+    18.53854705117168
+   ],
+   "MAE": [
+    7.343853801955816,
+    7.922560455640538
+   ],
+   "RMSE": [
+    9.934007666673764,
+    10.72419619080856
+   ],
+   "R2": [
+    0.7522236781580086,
+    0.8016472390951851
+   ]
+  },
+  "KNN": {
+   "MAPE": [
+    12.476580277974296,
+    15.220137600284867
+   ],
+   "MAE": [
+    5.630254059621164,
+    6.628750818622217
+   ],
+   "RMSE": [
+    9.23148917384682,
+    10.53334267685689
+   ],
+   "R2": [
+    0.7613798386634464,
+    0.8283388344405478
+   ]
+  },
+  "Random forest": {
+   "MAPE": [
+    11.548373661294645,
+    14.21858436506823
+   ],
+   "MAE": [
+    5.242896611989897,
+    6.231802808714287
+   ],
+   "RMSE": [
+    8.435086581612762,
+    9.773577562013035
+   ],
+   "R2": [
+    0.7961213600165811,
+    0.8557140513205286
+   ]
+  },
+  "Gradient boosting": {
+   "MAPE": [
+    11.519497307093665,
+    14.14872855636989
+   ],
+   "MAE": [
+    5.211487290179289,
+    6.158023772731216
+   ],
+   "RMSE": [
+    8.059585088316098,
+    9.390148845231137
+   ],
+   "R2": [
+    0.8116509401086759,
+    0.8681437030567223
+   ]
+  }
+ },
+ "test_point": {
+  "Naive baseline": {
+   "MAPE": 20.61565916975364,
+   "MAE": 8.751781787674954,
+   "RMSE": 12.759355994140174,
+   "R2": 0.6622459364260931
+  },
+  "Linear regression": {
+   "MAPE": 17.300444418136713,
+   "MAE": 7.6261931802909215,
+   "RMSE": 10.328557558581487,
+   "R2": 0.7786791030808435
+  },
+  "KNN": {
+   "MAPE": 13.786514606887696,
+   "MAE": 6.134133869144725,
+   "RMSE": 9.898225732761789,
+   "R2": 0.7967372574413574
+  },
+  "Random forest": {
+   "MAPE": 12.844575008334157,
+   "MAE": 5.730139900154924,
+   "RMSE": 9.116629633491518,
+   "R2": 0.8275704491385709
+  },
+  "Gradient boosting": {
+   "MAPE": 12.77760946944573,
+   "MAE": 5.673191392954999,
+   "RMSE": 8.733641617349795,
+   "R2": 0.841753611624649
+  }
+ },
+ "test_days": 87,
+ "ci_row_vs_day": {
+  "row_level": [
+   12.760565977175382,
+   12.926830036999393
+  ],
+  "day_level": [
+   11.548373661294645,
+   14.21858436506823
+  ]
+ },
+ "paired_diff": {
+  "Random forest \u2212 Gradient boosting": {
+   "point": 0.06696553888842693,
+   "ci": [
+    -0.0452601406302056,
+    0.17532913862671476
+   ],
+   "share_a_better": 11.899999999999999
+  },
+  "Random forest \u2212 Naive baseline": {
+   "point": -7.771084161419484,
+   "ci": [
+    -8.672797214441516,
+    -6.925262328695735
+   ],
+   "share_a_better": 100.0
+  }
+ },
+ "best_on_test": "Gradient boosting",
+ "lead_curves": {
+  "MADRID\u2013BARCELONA": {
+   "MAPE": 13.85768659253519,
+   "rows": 14711,
+   "by_lead": [
+    {
+     "lead_bin": "46\u201360",
+     "actual": 65.69,
+     "pred": 75.05,
+     "n": 4181
+    },
+    {
+     "lead_bin": "31\u201345",
+     "actual": 72.04,
+     "pred": 77.29,
+     "n": 3442
+    },
+    {
+     "lead_bin": "15\u201330",
+     "actual": 73.47,
+     "pred": 77.73,
+     "n": 4086
+    },
+    {
+     "lead_bin": "8\u201314",
+     "actual": 73.57,
+     "pred": 75.02,
+     "n": 1687
+    },
+    {
+     "lead_bin": "3\u20137",
+     "actual": 73.9,
+     "pred": 75.32,
+     "n": 1007
+    },
+    {
+     "lead_bin": "0\u20132",
+     "actual": 79.6,
+     "pred": 74.91,
+     "n": 308
+    }
+   ]
+  },
+  "MADRID\u2013SEVILLA": {
+   "MAPE": 16.210223079185372,
+   "rows": 17611,
+   "by_lead": [
+    {
+     "lead_bin": "46\u201360",
+     "actual": 47.62,
+     "pred": 46.3,
+     "n": 5665
+    },
+    {
+     "lead_bin": "31\u201345",
+     "actual": 51.05,
+     "pred": 49.71,
+     "n": 5104
+    },
+    {
+     "lead_bin": "15\u201330",
+     "actual": 50.36,
+     "pred": 52.99,
+     "n": 3852
+    },
+    {
+     "lead_bin": "8\u201314",
+     "actual": 50.21,
+     "pred": 55.84,
+     "n": 1465
+    },
+    {
+     "lead_bin": "3\u20137",
+     "actual": 50.32,
+     "pred": 56.47,
+     "n": 1163
+    },
+    {
+     "lead_bin": "0\u20132",
+     "actual": 55.03,
+     "pred": 58.09,
+     "n": 362
+    }
+   ]
+  },
+  "MADRID\u2013VALENCIA": {
+   "MAPE": 19.727561122457075,
+   "rows": 17861,
+   "by_lead": [
+    {
+     "lead_bin": "46\u201360",
+     "actual": 32.58,
+     "pred": 36.72,
+     "n": 6298
+    },
+    {
+     "lead_bin": "31\u201345",
+     "actual": 35.63,
+     "pred": 37.59,
+     "n": 5123
+    },
+    {
+     "lead_bin": "15\u201330",
+     "actual": 37.27,
+     "pred": 39.82,
+     "n": 3830
+    },
+    {
+     "lead_bin": "8\u201314",
+     "actual": 43.17,
+     "pred": 44.6,
+     "n": 1417
+    },
+    {
+     "lead_bin": "3\u20137",
+     "actual": 47.59,
+     "pred": 46.49,
+     "n": 884
+    },
+    {
+     "lead_bin": "0\u20132",
+     "actual": 55.03,
+     "pred": 53.02,
+     "n": 309
+    }
+   ]
+  }
+ },
+ "example_queries": {
+  "service": "Madrid \u2192 Barcelona \u00b7 AVE \u00b7 Turista \u00b7 Promo \u00b7 Fri 13 Sep 2019 08:30",
+  "rows": [
+   {
+    "searched N days before": 45.0,
+    "predicted price \u20ac": 83.58
+   },
+   {
+    "searched N days before": 21.0,
+    "predicted price \u20ac": 79.74
+   },
+   {
+    "searched N days before": 7.0,
+    "predicted price \u20ac": 77.45
+   },
+   {
+    "searched N days before": 2.0,
+    "predicted price \u20ac": 76.92
+   }
+  ],
+  "service_MAPE": 13.85768659253519,
+  "service_median_ape": 10.776915466806484,
+  "service_within10": 47.27074977907688
+ },
+ "by_month": {
+  "Jul": {
+   "tickets": 22565,
+   "actual_avg": 55.93,
+   "pred_avg": 55.91,
+   "MAE": 3.1,
+   "MAPE": 7.6,
+   "within10_%": 76.01,
+   "within20_%": 88.55,
+   "R2": 0.95,
+   "outside10_%": 23.99
+  },
+  "Aug": {
+   "tickets": 91932,
+   "actual_avg": 54.33,
+   "pred_avg": 59.18,
+   "MAE": 7.19,
+   "MAPE": 16.17,
+   "within10_%": 52.87,
+   "within20_%": 70.7,
+   "R2": 0.76,
+   "outside10_%": 47.13
+  },
+  "Sep": {
+   "tickets": 70053,
+   "actual_avg": 54.43,
+   "pred_avg": 55.39,
+   "MAE": 4.64,
+   "MAPE": 9.7,
+   "within10_%": 64.93,
+   "within20_%": 85.37,
+   "R2": 0.88,
+   "outside10_%": 35.07
+  },
+  "Oct": {
+   "tickets": 19279,
+   "actual_avg": 45.12,
+   "pred_avg": 43.33,
+   "MAE": 5.82,
+   "MAPE": 14.58,
+   "within10_%": 50.94,
+   "within20_%": 72.79,
+   "R2": 0.69,
+   "outside10_%": 49.06
+  }
+ },
+ "by_quarter": {
+  "Q3": {
+   "tickets": 184550,
+   "actual_avg": 54.57,
+   "pred_avg": 57.34,
+   "MAE": 5.72,
+   "MAPE": 12.66,
+   "within10_%": 60.27,
+   "within20_%": 78.45,
+   "R2": 0.83,
+   "outside10_%": 39.73
+  },
+  "Q4": {
+   "tickets": 19279,
+   "actual_avg": 45.12,
+   "pred_avg": 43.33,
+   "MAE": 5.82,
+   "MAPE": 14.58,
+   "within10_%": 50.94,
+   "within20_%": 72.79,
+   "R2": 0.69,
+   "outside10_%": 49.06
+  }
+ },
+ "by_season": {
+  "Summer": {
+   "tickets": 114497,
+   "actual_avg": 54.65,
+   "pred_avg": 58.54,
+   "MAE": 6.38,
+   "MAPE": 14.48,
+   "within10_%": 57.43,
+   "within20_%": 74.22,
+   "R2": 0.81,
+   "outside10_%": 42.57
+  },
+  "Autumn": {
+   "tickets": 89332,
+   "actual_avg": 52.42,
+   "pred_avg": 52.79,
+   "MAE": 4.89,
+   "MAPE": 10.75,
+   "within10_%": 61.91,
+   "within20_%": 82.65,
+   "R2": 0.86,
+   "outside10_%": 38.09
+  }
+ },
+ "by_dow": {
+  "Mon": {
+   "tickets": 30190,
+   "actual_avg": 52.95,
+   "pred_avg": 55.3,
+   "MAE": 5.38,
+   "MAPE": 12.51,
+   "within10_%": 61.27,
+   "within20_%": 78.69,
+   "R2": 0.85,
+   "outside10_%": 38.73
+  },
+  "Tue": {
+   "tickets": 29934,
+   "actual_avg": 49.25,
+   "pred_avg": 51.6,
+   "MAE": 5.93,
+   "MAPE": 14.1,
+   "within10_%": 56.99,
+   "within20_%": 75.75,
+   "R2": 0.8,
+   "outside10_%": 43.01
+  },
+  "Wed": {
+   "tickets": 29173,
+   "actual_avg": 50.25,
+   "pred_avg": 52.59,
+   "MAE": 6.42,
+   "MAPE": 14.81,
+   "within10_%": 54.77,
+   "within20_%": 72.84,
+   "R2": 0.76,
+   "outside10_%": 45.23
+  },
+  "Thu": {
+   "tickets": 30293,
+   "actual_avg": 53.08,
+   "pred_avg": 55.87,
+   "MAE": 6.39,
+   "MAPE": 14.83,
+   "within10_%": 56.14,
+   "within20_%": 75.51,
+   "R2": 0.79,
+   "outside10_%": 43.86
+  },
+  "Fri": {
+   "tickets": 32375,
+   "actual_avg": 57.45,
+   "pred_avg": 60.37,
+   "MAE": 5.76,
+   "MAPE": 12.18,
+   "within10_%": 61.37,
+   "within20_%": 78.38,
+   "R2": 0.82,
+   "outside10_%": 38.63
+  },
+  "Sat": {
+   "tickets": 23627,
+   "actual_avg": 52.11,
+   "pred_avg": 53.04,
+   "MAE": 4.98,
+   "MAPE": 11.22,
+   "within10_%": 59.39,
+   "within20_%": 82.74,
+   "R2": 0.86,
+   "outside10_%": 40.61
+  },
+  "Sun": {
+   "tickets": 28237,
+   "actual_avg": 60.27,
+   "pred_avg": 62.66,
+   "MAE": 5.06,
+   "MAPE": 9.82,
+   "within10_%": 65.92,
+   "within20_%": 82.64,
+   "R2": 0.87,
+   "outside10_%": 34.08
+  }
+ },
+ "monthly_full": [
+  {
+   "ym": "2019-04",
+   "part": "train",
+   "actual": 71.27,
+   "pred": 71.53,
+   "n": 13906
+  },
+  {
+   "ym": "2019-05",
+   "part": "train",
+   "actual": 63.81,
+   "pred": 63.73,
+   "n": 70789
+  },
+  {
+   "ym": "2019-06",
+   "part": "train",
+   "actual": 65.1,
+   "pred": 64.54,
+   "n": 64712
+  },
+  {
+   "ym": "2019-07",
+   "part": "train",
+   "actual": 58.29,
+   "pred": 58.21,
+   "n": 50593
+  },
+  {
+   "ym": "2019-07",
+   "part": "test",
+   "actual": 55.93,
+   "pred": 55.91,
+   "n": 22565
+  },
+  {
+   "ym": "2019-08",
+   "part": "test",
+   "actual": 54.33,
+   "pred": 59.18,
+   "n": 91932
+  },
+  {
+   "ym": "2019-09",
+   "part": "test",
+   "actual": 54.43,
+   "pred": 55.39,
+   "n": 70053
+  },
+  {
+   "ym": "2019-10",
+   "part": "test",
+   "actual": 45.12,
+   "pred": 43.33,
+   "n": 19279
+  }
+ ]
+}
